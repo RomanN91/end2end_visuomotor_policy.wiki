@@ -1,4 +1,4 @@
-End-to-End Training of Deep Visuomotor Policies
+# End-to-End Training of Deep Visuomotor Policies
 
 https://arxiv.org/pdf/1504.00702.pdf
 
@@ -74,3 +74,6 @@ Policy search в качестве функционала будем миними
 [u]: http://chart.apis.google.com/chart?cht=tx&chl=u_t
 
 ### Результаты
+
+В сравнении с предшествующими методами данный требует меньше примеров и находит лучшее решение, при этом дизайн системы не требует сложной ручной наладки частей так как решение тренируется end-to-end.
+![](https://github.com/RomanN91/end2end_visuomotor_policy/blob/master/imgs/results.png)
